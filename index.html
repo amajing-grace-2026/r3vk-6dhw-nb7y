@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tes Kesiapan Karier di Era AI</title>
+<meta name="description" content="Tes 20 soal untuk mengetahui gaya kamu menghadapi AI di dunia kerja: Penjelajah Teknologi, Perancang Strategi, Penguat Manusia, atau Pembelajar Bertahap.">
+<meta name="theme-color" content="#0d9488">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+  :root { --txt:#1f2937; --mut:#6b7280; --garis:#e5e7eb; --biru:#0d9488; --bg:#ffffff; --kartu:#f9fafb; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--txt); background:var(--bg); line-height:1.6; }
+  header, main, footer { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+  header { padding-top: 24px; }
+  h1 { font-size: 24px; margin: 8px 0 4px; font-weight: 600; }
+  h2 { font-size: 18px; margin: 20px 0 8px; font-weight: 600; }
+  h3 { font-size: 17px; margin: 12px 0 4px; }
+  p { margin: 8px 0; }
+  .mut { color: var(--mut); font-size: 14px; }
+  .kartu { background: var(--kartu); border: 1px solid var(--garis); border-radius: 12px; padding: 16px; margin: 12px 0; }
+  .btn { display:inline-block; border:1px solid var(--garis); background:#fff; color:var(--txt); border-radius:10px; padding:10px 16px; font-size:15px; cursor:pointer; text-decoration:none; font-family:inherit; }
+  .btn.utama { background: var(--biru); border-color: var(--biru); color:#fff; font-weight:600; }
+  .btn:disabled { opacity:.5; cursor:default; }
+  .masukan { border:1px solid var(--garis); border-radius:10px; padding:9px 12px; font-size:15px; font-family:inherit; width:100%; max-width:220px; }
+  .opsi { display:grid; gap:8px; margin-top:12px; }
+  .opsi button { text-align:left; border:1px solid var(--garis); background:#fff; border-radius:10px; padding:12px 14px; font-size:15px; cursor:pointer; font-family:inherit; color:var(--txt); }
+  .opsi button:hover { border-color: var(--biru); }
+  .opsi button.pilih { border:2px solid var(--biru); background:#f0fdfa; }
+  .progres { height: 8px; background: var(--garis); border-radius: 999px; overflow: hidden; margin: 12px 0; }
+  .progres i { display:block; height:100%; background: var(--biru); width:0; transition: width .2s; }
+  .bar { height: 10px; background: var(--garis); border-radius: 999px; overflow: hidden; margin-top: 4px; }
+  .bar i { display:block; height:100%; }
+  .baris { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  .nav { display:flex; justify-content:space-between; gap:8px; margin-top:16px; flex-wrap:wrap; }
+  .sembunyi { display:none !important; }
+  .tipe-baris { padding: 10px 0; border-bottom: 1px solid var(--garis); }
+  .tipe-baris:last-child { border-bottom: 0; }
+  .tipe-baris .judul { display:flex; justify-content:space-between; gap:8px; font-weight:600; }
+  .tips { margin: 6px 0 0 18px; padding:0; }
+  .tips li { margin: 4px 0; }
+  .analisa { padding: 12px 0; border-bottom: 1px solid var(--garis); }
+  .analisa:last-child { border-bottom: 0; }
+  .lencana { display:inline-block; font-size:12px; border-radius:999px; padding:2px 10px; margin-left:6px; vertical-align:middle; color:#fff; }
+  .pilihan { font-size:14px; color:var(--txt); margin:4px 0; }
+  .catatan { font-size:14px; color:var(--txt); background:#fff; border-left:3px solid var(--biru); padding:8px 12px; margin:6px 0 0; border-radius:0 8px 8px 0; }
+  .ringkas { font-size:16px; }
+  .share { display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin-top:12px; }
+  .btn.wa { background:#25d366; border-color:#25d366; color:#fff; font-weight:600; text-decoration:none; }
+  .track { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; border-radius:12px; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+  .track::-webkit-scrollbar { display:none; }
+  .slide { flex:0 0 100%; scroll-snap-align:start; display:block; }
+  .slide img { width:100%; height:auto; display:block; border-radius:12px; }
+  .dots { display:flex; justify-content:center; gap:8px; margin-top:10px; }
+  .dots button { width:10px; height:10px; border-radius:50%; border:0; padding:0; background:#cbd5e1; cursor:pointer; }
+  .dots button.on { background:var(--biru); }
+  footer { border-top: 1px solid var(--garis); margin-top: 32px; padding-top: 16px; padding-bottom: 32px; font-size: 14px; color: var(--mut); }
+  footer a { color: var(--biru); }
+  #toast { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); background: var(--txt); color:#fff; padding: 10px 14px; border-radius: 10px; font-size: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Tes Kesiapan Karier di Era AI</h1>
+  <p class="mut">20 soal. Pilih jawaban yang paling sesuai dengan kebiasaanmu yang sebenarnya, bukan yang ingin kamu lakukan.</p>
+</header>
+
+<main>
+  <!-- layar awal -->
+  <section id="mulai" class="kartu">
+    <p>Tes ini melihat <b>gaya kamu</b> menghadapi AI dan perubahan di dunia kerja. Hasilnya salah satu dari empat tipe: <b>Penjelajah Teknologi</b>, <b>Perancang Strategi</b>, <b>Penguat Manusia</b>, atau <b>Pembelajar Bertahap</b>. Setiap jawaban akan dijelaskan, jadi kamu tahu alasannya.</p>
+    <p class="mut">Tidak ada jawaban benar atau salah. Ini alat refleksi, bukan penilaian kemampuan dan bukan ramalan pekerjaan. Hasil hanya disimpan di perangkat ini. Tidak ada data yang dikirim ke server.</p>
+    <div class="nav">
+      <button class="btn utama" id="btnMulai">Mulai tes</button>
+    </div>
+    <div class="nav" style="margin-top:8px">
+      <input class="masukan" id="kodeCepat" type="text" autocomplete="off" placeholder="Kode lewati ke hasil">
+      <button class="btn" id="btnKode">Buka hasil</button>
+    </div>
+  </section>
+  <div class="kartu" style="padding:10px"><div class="carousel" id="kar1"></div><p class="mut" style="text-align:center;margin:6px 0 0;font-size:13px">Promosi · Amajing Labs</p></div>
+
+  <!-- layar soal -->
+  <section id="soal" class="sembunyi">
+    <div class="baris"><span class="mut" id="infoSoal"></span><span class="mut">Pilih satu jawaban</span></div>
+    <div class="progres"><i id="isiProgres"></i></div>
+    <div class="kartu">
+      <p id="teksSoal" style="font-size:17px;font-weight:600;margin:0"></p>
+      <div class="opsi" id="opsi"></div>
+    </div>
+    <div class="nav">
+      <button class="btn" id="btnPrev">← Sebelumnya</button>
+      <button class="btn utama" id="btnNext" disabled>Berikutnya →</button>
+    </div>
+  </section>
+
+  <!-- layar hasil -->
+  <section id="hasil" class="sembunyi">
+    <div class="kartu" style="text-align:center">
+      <div class="mut">Gaya kesiapan kariermu</div>
+      <div style="font-size:30px;font-weight:700;line-height:1.2" id="namaUtama"></div>
+      <p class="ringkas" id="ringkasUtama"></p>
+      <div class="mut" id="pendampingTeks"></div>
+    </div>
+
+    <h2>Seberapa kuat setiap tipe</h2>
+    <div class="kartu" id="daftarTipe"></div>
+
+    <h2>Tentang tipe kamu</h2>
+    <div class="kartu" id="detailUtama"></div>
+
+    <h2>Analisa jawabanmu</h2>
+    <p class="mut">Setiap jawaban punya penjelasan singkat. Tidak ada jawaban yang salah. Penjelasan ini hanya membantumu memahami pola pilihanmu.</p>
+    <div class="kartu" id="analisa"></div>
+
+    <div class="kartu" style="text-align:center">
+      <b>Ajak teman mencoba tes ini</b>
+      <div class="share">
+        <button class="btn utama" id="btnShare">📤 Bagikan</button>
+        <a class="btn wa" id="btnWa" target="_blank" rel="noopener" href="#">WhatsApp</a>
+        <button class="btn" id="btnSalinLink">Salin link</button>
+      </div>
+    </div>
+
+    <div class="kartu" style="padding:10px"><div class="carousel" id="kar2"></div><p class="mut" style="text-align:center;margin:6px 0 0;font-size:13px">Promosi · Amajing Labs</p></div>
+
+    <div class="nav">
+      <button class="btn" id="btnUlang">Ulangi tes</button>
+      <button class="btn" id="btnSalin">Salin hasil</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Dibuat oleh <b>Amajing Labs</b>.</p>
+  <p>
+    <a href="https://forms.gle/fZAtNMCwKqhQhgpKA" target="_blank" rel="noopener">💬 Kirim masukan</a> ·
+    <a href="https://saweria.co/amajinglabs" target="_blank" rel="noopener">☕ Traktir kopi</a>
+  </p>
+  <p>Tes ini adalah alat refleksi untuk mengenali gaya kerja, bukan penilaian kemampuan, nasihat karier, atau ramalan pekerjaan.</p>
+</footer>
+<div id="toast" class="sembunyi"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  // ---------- data tipe ----------
+  // Kode: T = Penjelajah Teknologi, S = Perancang Strategi, H = Penguat Manusia, B = Pembelajar Bertahap
+  var TIPE = {
+    T: { nama: 'Penjelajah Teknologi', warna: '#0ea5e9',
+      ringkas: 'Kamu cepat tertarik pada alat dan cara kerja baru. Kamu suka mencoba AI langsung, lalu belajar dari hasilnya.',
+      ciri: ['Cepat mencoba alat baru', 'Suka bereksperimen dan menguji ide', 'Penasaran pada cara kerja teknologi', 'Kadang tertarik pada terlalu banyak hal sekaligus'],
+      kuat: 'Kamu cepat beradaptasi, mudah menemukan trik baru, dan bisa membawa ide segar ke tim.',
+      perlu: 'Banyak alat yang dicoba tapi belum tentu dipakai dengan dalam. Kadang hasil eksperimen belum dicek ulang.',
+      tips: ['Pilih satu alat utama untuk pekerjaanmu minggu ini, dan kuasai sampai benar-benar lancar.', 'Catat hasil percobaanmu: apa yang berhasil, apa yang tidak, dan kenapa.', 'Sebelum memakai hasil AI untuk keputusan penting, cek ulang dengan sumber yang bisa dipercaya.'] },
+    S: { nama: 'Perancang Strategi', warna: '#6366f1',
+      ringkas: 'Kamu melihat AI sebagai alat untuk mencapai tujuan. Kamu suka menyusun rencana, alur kerja, dan dampak yang bisa diukur.',
+      ciri: ['Berpikir dalam urutan langkah dan tujuan', 'Suka mengatur prioritas', 'Menilai manfaat sebelum memakai sesuatu', 'Nyaman dengan target yang jelas'],
+      kuat: 'Kamu bisa mengubah teknologi menjadi rencana kerja yang nyata, dan membantu tim fokus pada yang penting.',
+      perlu: 'Kadang terlalu fokus pada rencana sampai lupa mencoba langkah kecil. Hal yang sulit diukur bisa terabaikan.',
+      tips: ['Tulis satu proses kerjamu yang paling berulang, lalu cari bagian mana yang bisa dibantu AI.', 'Mulai dengan uji coba kecil selama dua minggu sebelum merancang sistem besar.', 'Tentukan satu angka yang ingin kamu perbaiki, misalnya waktu kerja per laporan.'] },
+    H: { nama: 'Penguat Manusia', warna: '#f59e0b',
+      ringkas: 'Kekuatanmu ada pada hubungan dengan orang: empati, komunikasi, dan kepemimpinan. Kemampuan seperti ini tetap sangat dibutuhkan saat teknologi berubah.',
+      ciri: ['Peka pada perasaan dan kebutuhan orang', 'Pandai menjelaskan hal yang rumit', 'Suka bekerja bersama dan saling membantu', 'Menilai dampak sebuah keputusan pada orang lain'],
+      kuat: 'Kamu membantu tim tetap kompak saat ada perubahan, dan menjadi jembatan antara teknologi dan orang yang memakainya.',
+      perlu: 'Kadang menunda mencoba teknologi karena menunggu semua orang siap. Keterampilan teknis dasar bisa terasa tertinggal.',
+      tips: ['Pilih satu teknologi yang paling dekat dengan pekerjaanmu, lalu pelajari dasarnya bersama rekan.', 'Jadikan dirimu orang yang menjelaskan manfaat teknologi dengan bahasa sederhana.', 'Catat kemampuan manusia yang kamu bawa ke tim, misalnya negosiasi atau mediasi, agar bisa kamu tunjukkan.'] },
+    B: { nama: 'Pembelajar Bertahap', warna: '#10b981',
+      ringkas: 'Kamu berhati-hati dan teliti. Kamu ingin paham dulu sebelum memakai, lalu melangkah dengan konsisten.',
+      ciri: ['Ingin memahami aturan dan cara kerja dulu', 'Teliti memeriksa sumber dan hasil', 'Belajar setahap demi setahap', 'Stabil dan bisa diandalkan'],
+      kuat: 'Kamu menjaga mutu dan kepercayaan. Pekerjaanmu rapi, dan kamu tidak mudah terbawa tren yang belum jelas.',
+      perlu: 'Terlalu lama menunggu kepastian bisa membuat peluang terlewat. Belajar yang lambat kadang terasa tidak cukup.',
+      tips: ['Sisihkan 20 menit setiap hari untuk satu materi baru, lalu terapkan langsung di pekerjaan kecil.', 'Buat catatan sederhana tentang alat AI yang sudah kamu pahami dan batasannya.', 'Tetapkan batas waktu untuk memutuskan, supaya kehati-hatian tidak berubah jadi menunda.'] }
+  };
+  var URUT_TIPE = ['T', 'S', 'H', 'B'];
+
+  // ---------- 20 soal ----------
+  // Tiap soal: [teks, [[teks pilihan, kode tipe, penjelasan], ...4]]
+  // Setiap pilihan mewakili satu tipe, jadi setiap soal menambah 1 poin ke satu tipe.
+  var SOAL = [
+    ['Saat mendengar ada alat AI baru yang ramai dibicarakan, kamu?', [
+      ['Langsung mencobanya hari itu juga.', 'T', 'Kamu tertarik untuk langsung tahu cara kerjanya. Itu ciri Penjelajah Teknologi.'],
+      ['Mencari tahu apa manfaatnya untuk pekerjaan atau usahamu.', 'S', 'Kamu menilai dulu apakah alat itu berguna untuk tujuanmu. Itu ciri Perancang Strategi.'],
+      ['Menanyakan pendapat orang yang sudah memakainya.', 'H', 'Kamu lebih percaya pada pengalaman orang yang bisa diajak bicara. Itu ciri Penguat Manusia.'],
+      ['Menunggu sampai ada panduan yang jelas.', 'B', 'Kamu ingin memahami dulu sebelum mencoba. Itu ciri Pembelajar Bertahap.']]],
+    ['Dalam pekerjaanmu, tugas yang paling sering memakan waktu adalah?', [
+      ['Mencari informasi dan mencoba cara baru.', 'T', 'Kamu menghabiskan waktu untuk mengeksplorasi. Itu ciri Penjelajah Teknologi.'],
+      ['Mengatur banyak tugas dan prioritas.', 'S', 'Kamu sering berpikir tentang urutan dan tujuan. Itu ciri Perancang Strategi.'],
+      ['Berkomunikasi dan menyelesaikan masalah antarorang.', 'H', 'Kamu banyak bekerja lewat hubungan dengan orang lain. Itu ciri Penguat Manusia.'],
+      ['Memastikan setiap langkah sudah benar sesuai prosedur.', 'B', 'Kamu fokus pada ketepatan dan kepatuhan pada aturan. Itu ciri Pembelajar Bertahap.']]],
+    ['Jika AI bisa membantu membuat draf tulisan, kamu akan?', [
+      ['Mencoba berbagai variasi sampai puas.', 'T', 'Kamu suka menjelajah kemungkinan. Itu ciri Penjelajah Teknologi.'],
+      ['Memakainya untuk menyusun kerangka, lalu merapikan strategi pesan.', 'S', 'Kamu memakai alat untuk mencapai tujuan komunikasi. Itu ciri Perancang Strategi.'],
+      ['Memakainya lalu menyesuaikan nada agar terasa manusiawi.', 'H', 'Kamu peduli pada cara pembaca merasakan tulisan. Itu ciri Penguat Manusia.'],
+      ['Mengecek fakta dan memahami cara kerjanya dulu.', 'B', 'Kamu ingin hasil yang bisa dipercaya. Itu ciri Pembelajar Bertahap.']]],
+    ['Ketika harus belajar keterampilan baru, kamu lebih suka?', [
+      ['Langsung praktik lewat proyek kecil.', 'T', 'Kamu belajar paling baik dengan mencoba. Itu ciri Penjelajah Teknologi.'],
+      ['Belajar dengan tujuan dan tenggat yang jelas.', 'S', 'Kamu termotivasi oleh target yang bisa diukur. Itu ciri Perancang Strategi.'],
+      ['Belajar bersama teman atau mentor.', 'H', 'Kamu belajar lebih baik lewat diskusi dan dukungan. Itu ciri Penguat Manusia.'],
+      ['Belajar sedikit demi sedikit setiap hari.', 'B', 'Kamu nyaman dengan kemajuan yang stabil. Itu ciri Pembelajar Bertahap.']]],
+    ['Kalau ada perubahan besar di tempat kerja, reaksimu?', [
+      ['Antusias mencari peluang baru.', 'T', 'Kamu melihat perubahan sebagai kesempatan. Itu ciri Penjelajah Teknologi.'],
+      ['Menyusun rencana untuk memanfaatkan perubahan itu.', 'S', 'Kamu langsung memikirkan langkah strategisnya. Itu ciri Perancang Strategi.'],
+      ['Membantu rekan agar tidak panik dan tetap kompak.', 'H', 'Kamu memikirkan dampaknya pada orang-orang. Itu ciri Penguat Manusia.'],
+      ['Menunggu kejelasan dan bergerak perlahan.', 'B', 'Kamu ingin tahu arah yang pasti sebelum melangkah. Itu ciri Pembelajar Bertahap.']]],
+    ['Hal yang paling kamu yakini tidak mudah digantikan mesin adalah?', [
+      ['Rasa ingin tahu dan kreativitas.', 'T', 'Kamu percaya pada kemampuan mencipta hal baru. Itu ciri Penjelajah Teknologi.'],
+      ['Kemampuan membaca peluang dan mengambil keputusan.', 'S', 'Kamu menghargai penilaian strategis. Itu ciri Perancang Strategi.'],
+      ['Empati dan hubungan dengan orang.', 'H', 'Kamu menghargai kepekaan manusia. Itu ciri Penguat Manusia.'],
+      ['Ketelitian dan integritas dalam bekerja.', 'B', 'Kamu menghargai kepercayaan yang dibangun lewat kerja yang benar. Itu ciri Pembelajar Bertahap.']]],
+    ['Saat menghadapi aplikasi atau sistem baru yang rumit, kamu?', [
+      ['Menjelajahi setiap menunya sampai paham.', 'T', 'Kamu belajar dengan menekan dan mencoba. Itu ciri Penjelajah Teknologi.'],
+      ['Membuat peta alur kerja dulu sebelum mulai.', 'S', 'Kamu merancang langkah sebelum bertindak. Itu ciri Perancang Strategi.'],
+      ['Bertanya pada orang yang lebih paham.', 'H', 'Kamu memilih belajar dari orang lain. Itu ciri Penguat Manusia.'],
+      ['Membaca panduannya dari awal sampai selesai.', 'B', 'Kamu ingin memahami seluruh gambarannya. Itu ciri Pembelajar Bertahap.']]],
+    ['Kamu paling senang bekerja di lingkungan yang?', [
+      ['Serba cepat dan selalu ada hal baru.', 'T', 'Kamu bersemangat dengan ritme yang dinamis. Itu ciri Penjelajah Teknologi.'],
+      ['Punya target dan sistem yang tertata.', 'S', 'Kamu nyaman dengan struktur yang jelas. Itu ciri Perancang Strategi.'],
+      ['Penuh kerja sama dan saling mendukung.', 'H', 'Kamu nyaman bekerja dalam tim yang hangat. Itu ciri Penguat Manusia.'],
+      ['Stabil, dengan aturan yang konsisten.', 'B', 'Kamu bekerja baik dalam kondisi yang tenang dan teratur. Itu ciri Pembelajar Bertahap.']]],
+    ['Ketika AI memberi jawaban yang terasa keliru, kamu?', [
+      ['Mencoba memberi perintah lain sampai hasilnya bagus.', 'T', 'Kamu terbiasa memperbaiki lewat percobaan. Itu ciri Penjelajah Teknologi.'],
+      ['Mengecek bagian mana dalam alur kerja yang perlu diubah.', 'S', 'Kamu mencari akar masalahnya di proses. Itu ciri Perancang Strategi.'],
+      ['Menilai apakah jawabannya masuk akal bagi orang yang akan membacanya.', 'H', 'Kamu melihat hasil dari sisi pembaca. Itu ciri Penguat Manusia.'],
+      ['Memeriksa sumbernya dengan teliti sebelum dipakai.', 'B', 'Kamu memastikan kebenaran sebelum percaya. Itu ciri Pembelajar Bertahap.']]],
+    ['Dalam rapat tim tentang teknologi baru, peranmu biasanya?', [
+      ['Orang pertama yang mengusulkan percobaan.', 'T', 'Kamu biasanya yang paling cepat mencoba. Itu ciri Penjelajah Teknologi.'],
+      ['Menyusun langkah dan pembagian tugas.', 'S', 'Kamu membantu tim punya rencana yang jelas. Itu ciri Perancang Strategi.'],
+      ['Menjaga agar semua pendapat didengar.', 'H', 'Kamu memastikan semua suara terwakili. Itu ciri Penguat Manusia.'],
+      ['Mencatat kekhawatiran dan memastikan aturannya jelas.', 'B', 'Kamu memastikan risiko tidak terlewat. Itu ciri Pembelajar Bertahap.']]],
+    ['Jika ingin naik jabatan atau pindah kerja, kamu akan?', [
+      ['Mencari peluang yang paling baru dan menantang.', 'T', 'Kamu tertarik pada bidang yang sedang berkembang. Itu ciri Penjelajah Teknologi.'],
+      ['Menyusun rencana karier dengan target per tahun.', 'S', 'Kamu merencanakan langkah dengan tujuan yang jelas. Itu ciri Perancang Strategi.'],
+      ['Membangun jaringan dan reputasi lewat hubungan baik.', 'H', 'Kamu mengandalkan kepercayaan dari orang lain. Itu ciri Penguat Manusia.'],
+      ['Mengumpulkan bukti kemampuan satu per satu.', 'B', 'Kamu membangun reputasi dari bukti nyata. Itu ciri Pembelajar Bertahap.']]],
+    ['Hal yang paling membuatmu bersemangat belajar adalah?', [
+      ['Hasil eksperimen yang tidak terduga.', 'T', 'Kamu tertarik pada penemuan yang baru. Itu ciri Penjelajah Teknologi.'],
+      ['Dampak nyata yang bisa dihitung.', 'S', 'Kamu termotivasi oleh hasil yang terukur. Itu ciri Perancang Strategi.'],
+      ['Bisa membantu orang lain menjadi lebih baik.', 'H', 'Kamu termotivasi oleh manfaat untuk orang lain. Itu ciri Penguat Manusia.'],
+      ['Kemajuan kecil yang terasa setiap minggu.', 'B', 'Kamu nyaman dengan perkembangan yang konsisten. Itu ciri Pembelajar Bertahap.']]],
+    ['Saat menulis atau presentasi, kamu lebih menekankan?', [
+      ['Ide segar dan contoh yang belum umum.', 'T', 'Kamu suka menghadirkan sudut pandang baru. Itu ciri Penjelajah Teknologi.'],
+      ['Pesan utama dan struktur yang rapi.', 'S', 'Kamu menyusun pesan agar tujuannya tercapai. Itu ciri Perancang Strategi.'],
+      ['Cara pesan itu diterima pendengar.', 'H', 'Kamu memikirkan perasaan dan pemahaman audiens. Itu ciri Penguat Manusia.'],
+      ['Akurasi data dan sumber.', 'B', 'Kamu ingin materimu bisa dipercaya. Itu ciri Pembelajar Bertahap.']]],
+    ['Jika ada aturan baru soal penggunaan AI di kantor, kamu?', [
+      ['Penasaran ingin tahu di mana batasnya.', 'T', 'Kamu ingin memahami ruang geraknya. Itu ciri Penjelajah Teknologi.'],
+      ['Memikirkan cara agar aturan itu tetap memudahkan kerja.', 'S', 'Kamu mencari jalan tengah yang praktis. Itu ciri Perancang Strategi.'],
+      ['Memastikan rekan kerja paham dan tidak takut.', 'H', 'Kamu memikirkan dampaknya pada orang lain. Itu ciri Penguat Manusia.'],
+      ['Membaca aturannya dengan teliti dan mengikutinya.', 'B', 'Kamu menghargai kejelasan dan kepatuhan. Itu ciri Pembelajar Bertahap.']]],
+    ['Dalam memilih cara kerja, kamu lebih suka?', [
+      ['Mencoba cara baru yang belum pernah dipakai.', 'T', 'Kamu terbuka pada pendekatan yang berbeda. Itu ciri Penjelajah Teknologi.'],
+      ['Cara yang paling efisien dan terukur.', 'S', 'Kamu menilai dari hasil dan efisiensinya. Itu ciri Perancang Strategi.'],
+      ['Cara yang melibatkan orang lain.', 'H', 'Kamu percaya kerja bersama membuat hasil lebih baik. Itu ciri Penguat Manusia.'],
+      ['Cara yang sudah terbukti dan konsisten.', 'B', 'Kamu mengandalkan metode yang sudah teruji. Itu ciri Pembelajar Bertahap.']]],
+    ['Jika teman kerja kesulitan memakai teknologi baru, kamu?', [
+      ['Menunjukkan trik cepat yang sudah kamu temukan.', 'T', 'Kamu suka berbagi temuan yang praktis. Itu ciri Penjelajah Teknologi.'],
+      ['Membuat panduan langkah demi langkah.', 'S', 'Kamu membantu dengan sistem yang jelas. Itu ciri Perancang Strategi.'],
+      ['Duduk bersama dan membantu sampai paham.', 'H', 'Kamu membantu dengan kehadiran dan perhatian. Itu ciri Penguat Manusia.'],
+      ['Memberi waktu dan menjelaskan pelan-pelan.', 'B', 'Kamu sabar dan menghargai proses belajar. Itu ciri Pembelajar Bertahap.']]],
+    ['Menurutmu, kemampuan paling penting di masa depan adalah?', [
+      ['Terus mencoba hal baru.', 'T', 'Kamu percaya adaptasi adalah kunci. Itu ciri Penjelajah Teknologi.'],
+      ['Berpikir strategis dan mengambil keputusan.', 'S', 'Kamu menghargai kemampuan menentukan arah. Itu ciri Perancang Strategi.'],
+      ['Kecerdasan emosional dan kepemimpinan.', 'H', 'Kamu menghargai kemampuan memahami dan memimpin orang. Itu ciri Penguat Manusia.'],
+      ['Disiplin belajar dan ketelitian.', 'B', 'Kamu menghargai konsistensi dan mutu. Itu ciri Pembelajar Bertahap.']]],
+    ['Saat sedang tidak tahu jawabannya, kamu biasanya?', [
+      ['Bereksperimen sampai menemukan jawabannya.', 'T', 'Kamu mencari jawaban lewat percobaan. Itu ciri Penjelajah Teknologi.'],
+      ['Membuat daftar pertanyaan dan mencari jalur tercepat.', 'S', 'Kamu memecah masalah menjadi langkah. Itu ciri Perancang Strategi.'],
+      ['Berdiskusi dengan orang lain.', 'H', 'Kamu mencari jawaban lewat percakapan. Itu ciri Penguat Manusia.'],
+      ['Mencari sumber yang paling bisa dipercaya.', 'B', 'Kamu mencari jawaban yang sudah teruji. Itu ciri Pembelajar Bertahap.']]],
+    ['Kalau harus memilih satu, kamu lebih ingin dikenal sebagai?', [
+      ['Orang yang selalu update tren terbaru.', 'T', 'Kamu ingin selalu berada di depan. Itu ciri Penjelajah Teknologi.'],
+      ['Orang yang bisa mengatur banyak hal sekaligus.', 'S', 'Kamu ingin dikenal bisa mengelola dengan baik. Itu ciri Perancang Strategi.'],
+      ['Orang yang mudah dipercaya dan dekat dengan orang.', 'H', 'Kamu ingin dikenal karena hubungan yang baik. Itu ciri Penguat Manusia.'],
+      ['Orang yang rapi dan teliti.', 'B', 'Kamu ingin dikenal karena kualitas kerjamu. Itu ciri Pembelajar Bertahap.']]],
+    ['Jika karier 3 tahun lagi ingin kamu capai, kamu akan?', [
+      ['Menguasai alat dan tren terbaru di bidangmu.', 'T', 'Kamu menargetkan keahlian yang relevan dan terkini. Itu ciri Penjelajah Teknologi.'],
+      ['Membuat peta kemampuan dan target yang terukur.', 'S', 'Kamu merencanakan dengan indikator yang jelas. Itu ciri Perancang Strategi.'],
+      ['Membangun tim dan kepemimpinan yang kuat.', 'H', 'Kamu menargetkan pengaruh lewat orang lain. Itu ciri Penguat Manusia.'],
+      ['Menjadi ahli yang paling andal di satu bidang.', 'B', 'Kamu menargetkan kedalaman dan keandalan. Itu ciri Pembelajar Bertahap.']]]
+  ];
+  var KODE_CEPAT = 'LANGSUNG';
+  var SIMPAN = 'tesKesiapanKarier.v1';
+  var NAMA_LABEL = ['a', 'b', 'c', 'd'];
+
+  // ---------- util ----------
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function tampil(id, ya) { $(id).classList.toggle('sembunyi', !ya); }
+  function toast(t) { var el = $('toast'); el.textContent = t; el.classList.remove('sembunyi'); clearTimeout(toast._t); toast._t = setTimeout(function () { el.classList.add('sembunyi'); }, 2200); }
+  function simpanJSON(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function ambilJSON(k) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : null; } catch (e) { return null; } }
+
+  // Urutan pilihan diputar per soal supaya posisi jawaban tidak selalu sama.
+  // Kode tipe tetap, jadi penilaian tidak berubah.
+  function pilihanUrut(n) {
+    var o = SOAL[n][1], r = n % 4;
+    return o.slice(r).concat(o.slice(0, r));
+  }
+
+  // ---------- keadaan ----------
+  var jawab = new Array(SOAL.length).fill(null), i = 0;
+
+  function hitung() {
+    var skor = { T: 0, S: 0, H: 0, B: 0 };
+    jawab.forEach(function (k) { if (k) skor[k]++; });
+    var persen = {};
+    URUT_TIPE.forEach(function (k) { persen[k] = Math.round(skor[k] / SOAL.length * 100); });
+    var urut = URUT_TIPE.slice().sort(function (a, b) { return skor[b] - skor[a] || URUT_TIPE.indexOf(a) - URUT_TIPE.indexOf(b); });
+    var teratas = skor[urut[0]];
+    var seri = urut.filter(function (k) { return skor[k] === teratas; });
+    return { skor: skor, persen: persen, urut: urut, seri: seri };
+  }
+
+  // ---------- layar soal ----------
+  function tampilSoal() {
+    var s = SOAL[i];
+    $('infoSoal').textContent = 'Soal ' + (i + 1) + ' dari ' + SOAL.length;
+    $('isiProgres').style.width = ((i + (jawab[i] == null ? 0 : 1)) / SOAL.length * 100) + '%';
+    $('teksSoal').textContent = s[0];
+    var box = $('opsi'); box.innerHTML = '';
+    pilihanUrut(i).forEach(function (pl, k) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = NAMA_LABEL[k] + ') ' + pl[0];
+      if (jawab[i] === pl[1]) b.className = 'pilih';
+      b.onclick = function () { jawab[i] = pl[1]; simpanJSON(SIMPAN, { jawab: jawab, i: i }); tampilSoal(); };
+      box.appendChild(b);
+    });
+    $('btnPrev').disabled = i === 0;
+    $('btnNext').disabled = jawab[i] == null;
+    $('btnNext').textContent = i === SOAL.length - 1 ? 'Lihat hasil' : 'Berikutnya →';
+  }
+
+  function mulai(lanjut) {
+    if (!lanjut) { jawab = new Array(SOAL.length).fill(null); i = 0; }
+    tampil('mulai', false); tampil('hasil', false); tampil('soal', true);
+    tampilSoal();
+    window.scrollTo(0, 0);
+  }
+
+  $('btnMulai').onclick = function () { mulai(false); };
+  $('btnPrev').onclick = function () { if (i > 0) { i--; simpanJSON(SIMPAN, { jawab: jawab, i: i }); tampilSoal(); window.scrollTo(0, 0); } };
+  $('btnNext').onclick = function () {
+    if (jawab[i] == null) return;
+    if (i < SOAL.length - 1) { i++; simpanJSON(SIMPAN, { jawab: jawab, i: i }); tampilSoal(); window.scrollTo(0, 0); }
+    else tampilHasil();
+  };
+
+  // kode cepat: isi jawaban acak lalu langsung ke hasil (untuk melihat tampilan hasil)
+  $('btnKode').onclick = function () {
+    if ($('kodeCepat').value.trim().toUpperCase() !== KODE_CEPAT) return toast('Kode tidak dikenal.');
+    jawab = SOAL.map(function () { return URUT_TIPE[Math.floor(Math.random() * 4)]; });
+    i = SOAL.length - 1;
+    simpanJSON(SIMPAN, { jawab: jawab, i: i });
+    tampilHasil();
+  };
+
+  // ---------- analisa per jawaban ----------
+  function tulisPenjelasan(n) {
+    var k = jawab[n];
+    var pl = SOAL[n][1].filter(function (x) { return x[1] === k; })[0];
+    return pl;
+  }
+
+  function tampilAnalisa() {
+    var html = '';
+    SOAL.forEach(function (s, n) {
+      var pl = tulisPenjelasan(n);
+      if (!pl) return;
+      var t = TIPE[pl[1]];
+      html += '<div class="analisa"><b>Soal ' + (n + 1) + '</b>' +
+        '<span class="lencana" style="background:' + t.warna + '">' + esc(t.nama) + '</span>' +
+        '<p class="mut" style="margin:6px 0 0">' + esc(s[0]) + '</p>' +
+        '<p class="pilihan">Kamu memilih: <b>' + esc(pl[0]) + '</b></p>' +
+        '<div class="catatan">' + esc(pl[2]) + '</div></div>';
+    });
+    $('analisa').innerHTML = html;
+  }
+
+  // ---------- layar hasil ----------
+  function tampilHasil() {
+    var h = hitung();
+    simpanJSON(SIMPAN + '.hasil', { skor: h.skor, waktu: Date.now() });
+    tampil('soal', false); tampil('hasil', true);
+
+    var utama = TIPE[h.urut[0]];
+    if (h.seri.length > 1) {
+      var namaSeri = h.seri.map(function (k) { return TIPE[k].nama; });
+      $('namaUtama').textContent = namaSeri.join(' & ');
+      $('ringkasUtama').textContent = 'Hasilmu seimbang. Kamu punya ciri dari beberapa tipe sekaligus, dan jawaban di bawah menunjukkan bagian mana yang paling kuat.';
+      $('pendampingTeks').textContent = '';
+    } else {
+      $('namaUtama').textContent = utama.nama;
+      $('ringkasUtama').textContent = utama.ringkas;
+      var kedua = h.urut[1];
+      $('pendampingTeks').textContent = h.skor[kedua] > 0 && h.skor[kedua] !== h.skor[h.urut[0]]
+        ? 'Tipe pendamping: ' + TIPE[kedua].nama + ' (' + h.persen[kedua] + '%)'
+        : '';
+    }
+
+    // bar per tipe
+    var daftar = '';
+    URUT_TIPE.forEach(function (k) {
+      var t = TIPE[k];
+      daftar += '<div class="tipe-baris"><div class="judul"><span>' + t.nama + '</span><span>' + h.skor[k] + ' dari ' + SOAL.length + ' jawaban · ' + h.persen[k] + '%</span></div>' +
+        '<div class="bar"><i style="width:' + h.persen[k] + '%;background:' + t.warna + '"></i></div></div>';
+    });
+    $('daftarTipe').innerHTML = daftar;
+
+    // detail tipe utama (atau semua yang seri)
+    var tampilkan = h.seri.length > 1 ? h.seri : [h.urut[0]];
+    $('detailUtama').innerHTML = tampilkan.map(function (k) {
+      var t = TIPE[k];
+      return '<h3 style="color:' + t.warna + '">' + t.nama + '</h3>' +
+        '<p><b>Ciri-ciri:</b></p><ul class="tips">' + t.ciri.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('') + '</ul>' +
+        '<p><b>Kekuatanmu:</b> ' + esc(t.kuat) + '</p>' +
+        '<p><b>Yang perlu diperhatikan:</b> ' + esc(t.perlu) + '</p>' +
+        '<p><b>Tips praktis:</b></p><ul class="tips">' + t.tips.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>';
+    }).join('<hr style="border:0;border-top:1px solid var(--garis);margin:12px 0">');
+
+    tampilAnalisa();
+    window.scrollTo(0, 0);
+  }
+
+  $('btnUlang').onclick = function () { if (confirm('Mulai tes dari awal? Jawaban sebelumnya akan dihapus.')) { localStorage.removeItem(SIMPAN); localStorage.removeItem(SIMPAN + '.hasil'); mulai(false); } };
+  $('btnSalin').onclick = function () {
+    var h = hitung();
+    var teks = 'Tes Kesiapan Karier di Era AI: ' + h.seri.map(function (k) { return TIPE[k].nama; }).join(' & ') + '\n' +
+      URUT_TIPE.map(function (k) { return TIPE[k].nama + ': ' + h.persen[k] + '%'; }).join('\n');
+    if (navigator.clipboard) navigator.clipboard.writeText(teks).then(function () { toast('Hasil disalin.'); }, function () { toast('Gagal menyalin.'); });
+    else toast('Browser tidak mendukung salin.');
+  };
+
+  // ---------- mulai ----------
+  var tersimpan = ambilJSON(SIMPAN);
+  if (tersimpan && tersimpan.jawab) {
+    jawab = tersimpan.jawab; i = Math.min(tersimpan.i || 0, SOAL.length - 1);
+    if (jawab.every(function (x) { return x != null; }) && ambilJSON(SIMPAN + '.hasil')) { tampilHasil(); }
+    else if (jawab.some(function (x) { return x != null; })) { mulai(true); }
+  }
+
+  // ---------- banner berganti (carousel) ----------
+  // Semua banner mengarah ke portal Amajing Labs atau ke game/aplikasi di dalamnya.
+  var GH = 'https://amajing-grace-2026.github.io/';
+  var SLIDES = [
+    { gambar: 'ads/a.jpg', url: GH + 'Gamebalap/', nama: 'Neon Rush' },
+    { gambar: 'ads/b.jpg', url: GH + '5bip-xdq3-ghj1/', nama: 'Amajing Portal' },
+    { gambar: 'ads/c.jpg', url: GH + 'ti35-1ipi-t3en/', nama: 'Toko Komputer' },
+    { gambar: 'ads/d.jpg', url: GH + 'wm9d-83sq-y1cx/', nama: 'Amajing Defender' },
+    { gambar: 'ads/e.jpg', url: GH + '5gcx-64k1-i1w1/', nama: 'Ojek Hujan' },
+    { gambar: 'ads/f.jpg', url: GH + 'dunia-awal/', nama: 'Dunia Awal' },
+    { gambar: 'ads/g.jpg', url: GH + 'ul8v-ddod-vdh3/', nama: 'Warung Kopi Naik Kelas' },
+    { gambar: 'ads/h.jpg', url: GH + '5bip-xdq3-ghj1/', nama: 'Amajing Portal' },
+    { gambar: 'ads/i.jpg', url: GH + '5bip-xdq3-ghj1/', nama: 'Amajing Portal' },
+    { gambar: 'ads/j.jpg', url: GH + '5bip-xdq3-ghj1/', nama: 'Amajing Portal' },
+    { gambar: 'ads/k.jpg', url: GH + '5bip-xdq3-ghj1/', nama: 'Amajing Portal (semua game)' }
+  ];
+  var JEDA_MS = 3000;
+  function buatCarousel(el) {
+    var track = document.createElement('div'); track.className = 'track';
+    var dots = document.createElement('div'); dots.className = 'dots';
+    SLIDES.forEach(function (s) {
+      var a = document.createElement('a');
+      a.className = 'slide'; a.href = s.url; a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('aria-label', s.nama);
+      var img = document.createElement('img'); img.src = s.gambar; img.alt = s.nama;
+      a.appendChild(img); track.appendChild(a);
+    });
+    SLIDES.forEach(function (s, k) {
+      var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Banner ' + (k + 1) + ': ' + s.nama);
+      b.onclick = function () { pindah(k, false); jeda(); };
+      dots.appendChild(b);
+    });
+    el.appendChild(track); el.appendChild(dots);
+    var idx = 0, timer = null;
+    function lebar() { return track.clientWidth || 1; }
+    function tandai() { Array.prototype.forEach.call(dots.children, function (b, j) { b.classList.toggle('on', j === idx); }); }
+    function pindah(k, instan) {
+      idx = k;
+      track.scrollTo({ left: k * lebar(), behavior: instan ? 'auto' : 'smooth' });
+      tandai();
+    }
+    function nyalakan() {
+      timer = setInterval(function () {
+        var next = (idx + 1) % SLIDES.length;
+        pindah(next, next === 0);
+      }, JEDA_MS);
+    }
+    function jeda() { clearInterval(timer); nyalakan(); }
+    track.addEventListener('scroll', function () {
+      var k = Math.round(track.scrollLeft / lebar());
+      if (k !== idx && k >= 0 && k < SLIDES.length) { idx = k; tandai(); }
+    }, { passive: true });
+    track.addEventListener('pointerdown', jeda, { passive: true });
+    tandai(); nyalakan();
+  }
+  buatCarousel($('kar1'));
+  buatCarousel($('kar2'));
+
+  // ---------- bagikan ----------
+  // Alamat halaman ini sendiri, jadi tidak perlu ditulis tetap di kode.
+  var URL_SITUS = location.href.split('#')[0];
+  var TEKS_SHARE = 'Coba "Tes Kesiapan Karier di Era AI" — 20 soal, tahu gaya kamu menghadapi AI di dunia kerja: Penjelajah Teknologi, Perancang Strategi, Penguat Manusia, atau Pembelajar Bertahap. Coba juga yuk!';
+  function bagikan() {
+    if (navigator.share) {
+      navigator.share({ title: 'Tes Kesiapan Karier di Era AI', text: TEKS_SHARE, url: URL_SITUS }).catch(function () {});
+    } else {
+      salinLink();
+    }
+  }
+  function salinLink() {
+    var teks = TEKS_SHARE + ' ' + URL_SITUS;
+    if (navigator.clipboard) navigator.clipboard.writeText(teks).then(function () { toast('Link dan teks disalin.'); }, function () { toast('Gagal menyalin.'); });
+    else toast('Browser tidak mendukung salin.');
+  }
+  $('btnShare').onclick = bagikan;
+  $('btnSalinLink').onclick = salinLink;
+  $('btnWa').href = 'https://wa.me/?text=' + encodeURIComponent(TEKS_SHARE + ' ' + URL_SITUS);
+
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(function () {});
+})();
+</script>
+</body>
+</html>
